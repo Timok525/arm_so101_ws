@@ -1,0 +1,2 @@
+[console_scripts]
+joint_state_to_serial = so101_serial_bridge.joint_state_to_serial:main

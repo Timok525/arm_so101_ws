@@ -1,0 +1,40 @@
+[0.395s] Invoking command in '/home/xy_w/arm_so101_ws/src/so101_serial_bridge': AMENT_PREFIX_PATH=/home/xy_w/arm_so101_ws/install/so101_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xy_w/arm_so101_ws/install/so101_urdf:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xy_w/arm_so101_ws/build/so101_serial_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/so101_serial_bridge build --build-base /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build install --record /home/xy_w/arm_so101_ws/build/so101_serial_bridge/install.log --single-version-externally-managed install_data
+[0.530s] running egg_info
+[0.530s] creating ../../build/so101_serial_bridge/so101_serial_bridge.egg-info
+[0.539s] writing ../../build/so101_serial_bridge/so101_serial_bridge.egg-info/PKG-INFO
+[0.539s] writing dependency_links to ../../build/so101_serial_bridge/so101_serial_bridge.egg-info/dependency_links.txt
+[0.539s] writing entry points to ../../build/so101_serial_bridge/so101_serial_bridge.egg-info/entry_points.txt
+[0.539s] writing requirements to ../../build/so101_serial_bridge/so101_serial_bridge.egg-info/requires.txt
+[0.539s] writing top-level names to ../../build/so101_serial_bridge/so101_serial_bridge.egg-info/top_level.txt
+[0.539s] writing manifest file '../../build/so101_serial_bridge/so101_serial_bridge.egg-info/SOURCES.txt'
+[0.557s] reading manifest file '../../build/so101_serial_bridge/so101_serial_bridge.egg-info/SOURCES.txt'
+[0.557s] writing manifest file '../../build/so101_serial_bridge/so101_serial_bridge.egg-info/SOURCES.txt'
+[0.557s] running build
+[0.557s] running build_py
+[0.557s] creating /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build
+[0.557s] creating /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib
+[0.557s] creating /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib/so101_serial_bridge
+[0.557s] copying so101_serial_bridge/__init__.py -> /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib/so101_serial_bridge
+[0.557s] copying so101_serial_bridge/joint_state_to_serial.py -> /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib/so101_serial_bridge
+[0.557s] running install
+[0.561s] running install_lib
+[0.570s] creating /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge
+[0.570s] copying /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib/so101_serial_bridge/__init__.py -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge
+[0.570s] copying /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build/lib/so101_serial_bridge/joint_state_to_serial.py -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge
+[0.570s] byte-compiling /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge/__init__.py to __init__.cpython-312.pyc
+[0.570s] byte-compiling /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge/joint_state_to_serial.py to joint_state_to_serial.cpython-312.pyc
+[0.573s] running install_data
+[0.573s] creating /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/ament_index
+[0.573s] creating /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/ament_index/resource_index
+[0.573s] creating /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/ament_index/resource_index/packages
+[0.573s] copying resource/so101_serial_bridge -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/ament_index/resource_index/packages
+[0.573s] copying package.xml -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/so101_serial_bridge
+[0.573s] creating /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/so101_serial_bridge/launch
+[0.573s] copying launch/display_and_hardware.launch.py -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/so101_serial_bridge/launch
+[0.573s] copying launch/joint_state_to_serial.launch.py -> /home/xy_w/arm_so101_ws/install/so101_serial_bridge/share/so101_serial_bridge/launch
+[0.573s] running install_egg_info
+[0.582s] Copying ../../build/so101_serial_bridge/so101_serial_bridge.egg-info to /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages/so101_serial_bridge-0.1.0-py3.12.egg-info
+[0.583s] running install_scripts
+[0.645s] Installing joint_state_to_serial script to /home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/so101_serial_bridge
+[0.645s] writing list of installed files to '/home/xy_w/arm_so101_ws/build/so101_serial_bridge/install.log'
+[0.659s] Invoked command in '/home/xy_w/arm_so101_ws/src/so101_serial_bridge' returned '0': AMENT_PREFIX_PATH=/home/xy_w/arm_so101_ws/install/so101_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xy_w/arm_so101_ws/install/so101_urdf:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xy_w/arm_so101_ws/build/so101_serial_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xy_w/arm_so101_ws/install/so101_serial_bridge/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/so101_serial_bridge build --build-base /home/xy_w/arm_so101_ws/build/so101_serial_bridge/build install --record /home/xy_w/arm_so101_ws/build/so101_serial_bridge/install.log --single-version-externally-managed install_data

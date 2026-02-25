@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: so101-serial-bridge
+Version: 0.1.0
+Summary: Bridge /joint_states to SO101 servo serial protocol.
+Maintainer: TODO
+Maintainer-email: TODO@email.com
+License: BSD

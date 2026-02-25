@@ -1,0 +1,9 @@
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/uninstall.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/so101_urdf_uninstall.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/test.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/edit_cache.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/rebuild_cache.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/list_install_components.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/install.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/install/local.dir
+/home/xy_w/arm_so101_ws/build/so101_urdf/CMakeFiles/install/strip.dir

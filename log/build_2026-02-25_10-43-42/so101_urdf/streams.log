@@ -1,0 +1,59 @@
+[0.006s] Invoking command in '/home/xy_w/arm_so101_ws/build/so101_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xy_w/arm_so101_ws/src/so101_urdf -DCMAKE_INSTALL_PREFIX=/home/xy_w/arm_so101_ws/install/so101_urdf
+[0.046s] -- The C compiler identification is GNU 13.3.0
+[0.082s] -- The CXX compiler identification is GNU 13.3.0
+[0.094s] -- Detecting C compiler ABI info
+[0.155s] -- Detecting C compiler ABI info - done
+[0.160s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.160s] -- Detecting C compile features
+[0.160s] -- Detecting C compile features - done
+[0.166s] -- Detecting CXX compiler ABI info
+[0.228s] -- Detecting CXX compiler ABI info - done
+[0.233s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.233s] -- Detecting CXX compile features
+[0.233s] -- Detecting CXX compile features - done
+[0.235s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.317s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.426s] -- Configuring done (0.4s)
+[0.427s] -- Generating done (0.0s)
+[0.428s] -- Build files have been written to: /home/xy_w/arm_so101_ws/build/so101_urdf
+[0.432s] Invoked command in '/home/xy_w/arm_so101_ws/build/so101_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xy_w/arm_so101_ws/src/so101_urdf -DCMAKE_INSTALL_PREFIX=/home/xy_w/arm_so101_ws/install/so101_urdf
+[0.433s] Invoking command in '/home/xy_w/arm_so101_ws/build/so101_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xy_w/arm_so101_ws/build/so101_urdf -- -j22 -l22
+[0.456s] Invoked command in '/home/xy_w/arm_so101_ws/build/so101_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xy_w/arm_so101_ws/build/so101_urdf -- -j22 -l22
+[0.463s] Invoking command in '/home/xy_w/arm_so101_ws/build/so101_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/xy_w/arm_so101_ws/build/so101_urdf
+[0.467s] -- Install configuration: ""
+[0.467s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/config
+[0.467s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/config/joint_names_so101_urdf.yaml
+[0.467s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/config/display.rviz
+[0.467s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/launch
+[0.467s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/launch/gazebo.launch.py
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/launch/display.launch.py
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/launch/__pycache__
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/launch/__pycache__/display.launch.cpython-312.pyc
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/Link_6.STL
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/base_link.STL
+[0.468s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/link_1.STL
+[0.469s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/Link_2.STL
+[0.470s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/Link_5.STL
+[0.471s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/Link_3.STL
+[0.472s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/meshes/Link_4.STL
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/textures
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/urdf
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/urdf/so101_urdf.urdf
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/urdf/so101_urdf.csv
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/ament_index/resource_index/package_run_dependencies/so101_urdf
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/ament_index/resource_index/parent_prefix_path/so101_urdf
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/environment/ament_prefix_path.sh
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/environment/ament_prefix_path.dsv
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/environment/path.sh
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/environment/path.dsv
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/local_setup.bash
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/local_setup.sh
+[0.473s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/local_setup.zsh
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/local_setup.dsv
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/package.dsv
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/ament_index/resource_index/packages/so101_urdf
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/cmake/so101_urdfConfig.cmake
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/cmake/so101_urdfConfig-version.cmake
+[0.474s] -- Installing: /home/xy_w/arm_so101_ws/install/so101_urdf/share/so101_urdf/package.xml
+[0.475s] Invoked command in '/home/xy_w/arm_so101_ws/build/so101_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/xy_w/arm_so101_ws/build/so101_urdf
