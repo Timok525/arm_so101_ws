@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: so101_urdf
+    relative_path: urdf/so101_urdf.urdf
+  srdf:
+    relative_path: config/so101_urdf.srdf
+  package_settings:
+    author_name: xy_525
+    author_email: 594696215@qq.com
+    generated_timestamp: 1771991397
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

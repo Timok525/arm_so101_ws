@@ -4,6 +4,12 @@
      For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
 <robot
   name="so101_urdf">
+  <link name="base_footprint">
+    </link>
+    <joint name="base_footprint_joint" type="fixed">
+        <parent link="base_footprint" />
+        <child link="base_link" />
+    </joint>
   <link
     name="base_link">
     <inertial>
@@ -29,7 +35,7 @@
           filename="package://so101_urdf/meshes/base_link.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -69,7 +75,7 @@
           filename="package://so101_urdf/meshes/link_1.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -99,8 +105,8 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
   <link
     name="Link_2">
@@ -127,7 +133,7 @@
           filename="package://so101_urdf/meshes/Link_2.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -157,8 +163,8 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
   <link
     name="Link_3">
@@ -185,7 +191,7 @@
           filename="package://so101_urdf/meshes/Link_3.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -215,8 +221,8 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
   <link
     name="Link_4">
@@ -243,7 +249,7 @@
           filename="package://so101_urdf/meshes/Link_4.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -273,8 +279,8 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
   <link
     name="Link_5">
@@ -301,7 +307,7 @@
           filename="package://so101_urdf/meshes/Link_5.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -331,8 +337,8 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
   <link
     name="Link_6">
@@ -359,7 +365,7 @@
           filename="package://so101_urdf/meshes/Link_6.STL" />
       </geometry>
       <material
-        name="">
+        name="white">
         <color
           rgba="1 1 1 1" />
       </material>
@@ -389,7 +395,7 @@
     <limit
       lower="-1.5708"
       upper="1.5708"
-      effort="0"
-      velocity="0" />
+      effort="100"
+      velocity="0.5" />
   </joint>
 </robot>

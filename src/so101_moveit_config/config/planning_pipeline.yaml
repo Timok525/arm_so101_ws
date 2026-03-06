@@ -1,0 +1,14 @@
+planning_pipelines:
+  # 定义默认的规划管道
+  pipeline_id: ompl
+  
+  ompl:
+    # 这里是核心：我们重新定义适配器列表，去掉那个脆弱的 TOTG
+    planning_request_adapters:
+      - default_planner_request_adapters/ResolveConstraintFrames
+      - default_planner_request_adapters/FixWorkspaceBounds
+      - default_planner_request_adapters/FixStartStateBounds
+      - default_planner_request_adapters/FixStartStateCollision
+      - default_planner_request_adapters/FixStartStatePathConstraints
+      # 用这个稳定的替代原来的 AddTimeOptimalParameterization
+      - default_planner_request_adapters/AddIterativeSplineParameterization
