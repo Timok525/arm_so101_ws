@@ -22,6 +22,7 @@
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/launch/warehouse_db.launch.py
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/launch/static_virtual_joint_tfs.launch.py
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/config/planning_pipeline.yaml
+/home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/config/moveit_controllers.yaml
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/config/so101_urdf.srdf
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/config/pilz_cartesian_limits.yaml
 /home/xy_w/arm_so101_ws/install/so101_moveit_config/share/so101_moveit_config/config/initial_positions.yaml

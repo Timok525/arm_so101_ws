@@ -112,6 +112,10 @@ class JointStateToSerial(Node):
         self._lock = threading.Lock()
         self._latest_positions: Dict[str, float] = {}
         self._initial_positions: Dict[str, float] = {}
+        
+        # Cache for last sent ticks to avoid spamming serial with same values
+        self._last_sent_ticks: Dict[int, int] = {}
+        self.declare_parameter("tick_deadband", 1)  # Only send if change > 1 tick
 
         topic = str(self.get_parameter("topic").value)
         self._sub = self.create_subscription(JointState, topic, self._on_joint_state, 10)
@@ -235,6 +239,7 @@ class JointStateToSerial(Node):
         min_tick = int(self.get_parameter("min_tick").value)
         max_tick = int(self.get_parameter("max_tick").value)
         addr_goal_position = int(self.get_parameter("addr_goal_position").value)
+        tick_deadband = int(self.get_parameter("tick_deadband").value)
 
         wait_initial = bool(self.get_parameter("wait_for_initial_joint_state").value)
         zero_from_first = bool(self.get_parameter("zero_from_first_joint_state").value)
@@ -269,6 +274,16 @@ class JointStateToSerial(Node):
 
             goal_tick = int(round(zero + direction * angle_rad * ticks_per_rad))
             goal_tick = _clamp_int(goal_tick, min_tick, max_tick)
+
+            # --- Anti-Jitter / Deadband Check ---
+            last_tick = self._last_sent_ticks.get(servo_id)
+            if last_tick is not None and tick_deadband > 0:
+                if abs(goal_tick - last_tick) <= tick_deadband:
+                    # Change is too small, ignore to prevent jitter
+                    continue
+            
+            # Update cache and send
+            self._last_sent_ticks[servo_id] = goal_tick
             self._write_goal_position(servo_id, addr_goal_position, goal_tick)
 
     def _write_goal_position(self, servo_id: int, addr: int, position: int) -> None:
